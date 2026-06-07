@@ -1,0 +1,40 @@
+# 大文件/媒体文件
+*.mp4
+*.wav
+*.mp3
+*.avi
+*.mkv
+
+# 模型权重/预训练模型
+CosyVoice/pretrained_models/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# ffmpeg 二进制
+ffmpeg-8.1-essentials_build/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 环境变量
+.env
+.env.local
